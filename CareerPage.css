@@ -1,0 +1,271 @@
+/* CareerPage.css */
+
+.career-container {
+  min-height: 140vh !important;
+  background-image: linear-gradient(to right, #340069 0%, #dddbdbf0 80%) !important;
+  padding-bottom: 40px;
+}
+
+
+.career-hero {
+  padding-top: 120px;
+  margin-bottom: 2rem;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  
+}
+.wave2{
+  margin-top: -130px !important;
+
+}
+.director-photo {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #d7a221;
+  margin-bottom: 12px;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.director-photo:hover {
+  transform: scale(1.08);
+  box-shadow: 0 4px 15px rgba(199, 143, 28, 0.4);
+}
+
+
+.scoophead {
+  font-size: 2.5rem;
+  font-family: "Aboreto", system-ui;
+  font-weight: 600;
+  color: #c78f1c;
+  margin-bottom: 1rem;
+}
+
+.believetag {
+  font-size: 1.2rem;
+  color: #fff;
+  margin: 0 auto;
+  margin-left:  40px;
+  margin-right: 40px;
+  line-height: 30px;
+  text-align: center;
+}
+
+.directors-section {
+  margin-top: 80px !important;
+  text-align: center;
+}
+
+.meetp {
+  font-family: "Aboreto", system-ui;
+  font-size: 2rem;
+  color: #c78f1c;
+  margin-bottom: 2rem;
+}
+
+.directors-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 62px !important;
+  justify-content: center;
+  margin-top: 24px;
+}
+
+.director-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 890px !important;
+  background: rgba(255,255,255,0.08);
+  border-radius: 16px;
+  padding: 24px 16px 16px 16px;
+  box-shadow: 0 2px 8px rgba(52,0,105,0.08);
+}
+
+.director-photo {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #d7a221;
+  margin-bottom: 12px;
+}
+
+.derectornamep {
+  color: #c78f1c;
+  font-size: 1.1rem;
+  margin-top: 20px;
+  font-weight: 500;
+}
+
+.diorector {
+  color: #dcd7d7;
+  font-size: 1rem;
+  margin-top: 4px;
+}
+.div-bottom-career{
+  width: 100%;
+    height: 100px;
+    position: absolute;
+    margin-top: 60px;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .scoophead {
+    font-size: 2.2rem;
+  }
+  
+  
+  .believetag {
+    font-size: 12px;
+    max-width: 600px;
+  }
+  
+  .meetp {
+    font-size: 1.8rem;
+  }
+  
+  .directors-grid {
+    gap: 24px;
+  }
+  
+  .director-card {
+    max-width: 180px;
+    padding: 20px 12px 12px 12px;
+  }
+  
+  .director-photo {
+    width: 100px;
+    height: 100px;
+  }
+}
+
+@media (max-width: 768px) {
+  .career-container{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+  }
+  .div-bottom-career{
+    display: none;
+  }
+  .career-hero {
+    padding-top: 100px;
+    margin-bottom: 1.5rem;
+  }
+  .believetag{
+    font-family: sans-serif;
+  }
+  .scoophead {
+    font-size: 1.1rem;
+  }
+  
+  .believetag {
+    font-size: 1rem;
+    max-width: 500px;
+    padding: 0 20px;
+  }
+  
+  .meetp {
+    font-size: 1.5rem;
+  }
+  
+  .directors-grid {
+    gap: 20px;
+    padding: 0 20px;
+  }
+  
+  .director-card {
+    max-width: 160px;
+    padding: 16px 10px 10px 10px;
+  }
+  
+  .director-photo {
+    width: 80px;
+    height: 80px;
+  }
+  
+  .derectornamep {
+    font-size: 1rem;
+  }
+  
+  .diorector {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .career-hero {
+    padding-top: 80px;
+  }
+  
+  .scoophead {
+    font-size: 16px;
+  }
+  
+  .believetag {
+    font-size: 12px;
+    padding: 0 15px;
+    margin-left: 20px;
+    margin-right: 20px;
+  }
+  
+  .meetp {
+    font-size: 1.3rem;
+  }
+  
+  .directors-grid {
+    flex-direction: column;
+    gap: 16px;
+    padding: 0 15px;
+  }
+  
+  .director-card {
+    max-width: 200px;
+    padding: 20px 15px 15px 15px;
+    
+  }
+  
+  .director-photo {
+    width: 90px;
+    height: 90px;
+  }
+}
+
+@media (max-width: 360px) {
+  .scoophead {
+    font-size: 1.3rem;
+  }
+  
+  .believetag {
+    font-size: 0.85rem;
+    padding: 0 10px;
+  }
+  
+  .meetp {
+    font-size: 1.1rem;
+  }
+  
+  .director-card {
+    max-width: 180px;
+    padding: 16px 12px 12px 12px;
+  }
+  
+  .director-photo {
+    width: 80px;
+    height: 80px;
+  }
+  
+  .derectornamep {
+    font-size: 0.9rem;
+  }
+  
+  .diorector {
+    font-size: 0.8rem;
+  }
+}
